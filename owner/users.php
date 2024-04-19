@@ -17,7 +17,7 @@ $request->setName('test user');
 $request->setEmail('test@example.com');
 $request->setIsActive(1);
 $request->setAllowLogin(1);
-$request->setIdcloudrole(4);
+$request->setIdRole(4);
 
 $user = $api->createUser($request);
 
